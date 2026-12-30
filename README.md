@@ -1,0 +1,2 @@
+# is_e2e_wait_repo_created_1u0rot6a
+E2E chain1 repo is_e2e_wait_repo_created_1u0rot6a
